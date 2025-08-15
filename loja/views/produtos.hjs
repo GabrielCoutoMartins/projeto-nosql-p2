@@ -1,0 +1,50 @@
+<html>
+	<head>
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+		<title>Produtos</title>
+		<style>
+			.produto {
+				padding: 12px;
+				background: #f9f9f9;
+				border: 1px solid #ddd;
+				margin-bottom: 24px;
+			}
+		</style>
+	</head>
+	<body>
+		<ul class="nav nav-pills">
+  			<li class="nav-item">
+    			<a class="nav-link" href="#">BDAg Shop</a>
+  			</li>
+  			<li class="nav-item">
+    			<a class="nav-link active" href="/">Início</a>
+  			</li>
+  			<li class="nav-item">
+    			<a class="nav-link" href="/novoproduto">Novo produtos</a>
+  			</li>
+  			<li class="nav-item">
+    			<a class="nav-link" href="/produtos">Produtos</a>
+  			</li>
+  			<li class="nav-item">
+    			<a class="nav-link" href="#">Carrinho</a>
+  			</li>
+		</ul>
+		<div class="container">
+			<h1>Bem vindo(a), {{usuario.nome}}!</h1>
+			<div class="col-8">
+				<h3>Produtos disponiveis</h3>
+				<ol>
+				{{#itens}}
+					<li>
+						<div class="produto">
+							{{descricao}}<br>
+							R$ {{preco}}<br>
+							<button>Comprar</button>
+						</div>>
+					</li>
+				{{/itens}}
+				</ol>
+			</div>
+		</div>
+	</body>
+</html>

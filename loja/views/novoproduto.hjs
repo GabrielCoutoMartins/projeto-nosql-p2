@@ -1,0 +1,34 @@
+<html>
+	<head>
+		<title>BDAg Shop</title>
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+	</head>
+	<body>
+		<ul class="nav nav-pills">
+  			<li class="nav-item">
+    			<a class="nav-link" href="#">BDAg Shop</a>
+  			</li>
+  			<li class="nav-item">
+    			<a class="nav-link active" href="/">Início</a>
+  			</li>
+  			<li class="nav-item">
+    			<a class="nav-link" href="/novoproduto">Novo produtos</a>
+  			</li>
+  			 	<li class="nav-item">
+    			<a class="nav-link" href="/produtos">Produtos</a>
+  			</li>
+  			<li class="nav-item">
+    			<a class="nav-link" href="#">Carrinho</a>
+  			</li>
+		</ul>
+		<div class="container">
+			<h1>faça cadastro de Produto</h1>
+			<form action="/incluirproduto" method="post">
+				<input type="text" name="nome" placeholder="Nome do Produto"><br/>
+				<input type="text" name="descricao" placeholder="Descrição"><br/>
+				<input type="text" name="preco" placeholder="Preço em Reais"><br/>
+				<input type="submit" value="incluirproduto">
+			</form>
+		</div>
+	</body
+</html>
